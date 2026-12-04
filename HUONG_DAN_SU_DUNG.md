@@ -25,10 +25,11 @@ Công cụ tự động đăng nhập Outlook/Hotmail, đăng ký/xác minh tài
 
 ## 1. Cách chạy nhanh (bằng file `.exe` hoặc Python)
 
-### Cách A: Chạy từ file `.exe` (khuyên dùng cho người dùng cuối)
-1. Đặt file `OpenAI_Codex_Auto_Verifier.exe` vào **một thư mục riêng** (ví dụ `D:\OpenAI_Verifier\`) vì app sẽ tự tạo `config.json`, `alias_state.txt`, `platform-tools\` và thư mục `output\` ngay cạnh file `.exe` (xem logic tại [config_manager.py](config_manager.py#L10-L18)).
-2. Đảm bảo máy có **Microsoft Edge** hoặc **Google Chrome** (tool tự ưu tiên Edge/Chrome sẵn có trên Windows theo [browser_runner.py](browser_runner.py#L520-L548)).
-3. Nháy đúp mở `OpenAI_Codex_Auto_Verifier.exe`.
+### Cách A: Chạy từ file `.exe` (khuyên dùng cho người dùng cuối — không cần biết Python)
+1. **Tải file `.exe` mới nhất tại:** [**OpenAI_Codex_Auto_Verifier.exe (GitHub Releases)**](https://github.com/khangho2611/openai-codex-auto-verifier/releases/latest) *(hoặc bản local `dist\OpenAI_Codex_Auto_Verifier.exe`)*.
+2. Đặt file `OpenAI_Codex_Auto_Verifier.exe` vào **một thư mục riêng** (ví dụ `D:\OpenAI_Verifier\`) vì app sẽ tự tạo `config.json`, `alias_state.txt`, `platform-tools\` và thư mục `output\` ngay cạnh file `.exe` (xem logic tại [config_manager.py](config_manager.py#L10-L18)).
+3. Đảm bảo máy có **Microsoft Edge** hoặc **Google Chrome** (tool tự ưu tiên Edge/Chrome sẵn có trên Windows theo [browser_runner.py](browser_runner.py#L520-L548)).
+4. Nháy đúp mở `OpenAI_Codex_Auto_Verifier.exe`.
 
 ### Cách B: Chạy từ mã nguồn Python
 1. Cài Python 3.11+ trên Windows.
