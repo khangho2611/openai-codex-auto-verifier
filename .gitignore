@@ -1,0 +1,22 @@
+# Python / Build
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.spec
+
+# Secrets, cấu hình cá nhân & dữ liệu tài khoản
+.env
+config.json
+accounts_status.json
+alias_state.txt
+*.xlsx
+*.csv
+!requirements.txt
+
+# Thư mục dữ liệu chạy & công cụ tải về
+output/
+tmpyeu5sicj/
+platform-tools/
+*.log
