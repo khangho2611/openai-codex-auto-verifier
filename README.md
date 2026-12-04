@@ -6,7 +6,7 @@
 
 ## ⬇️ Tải về & Chạy ngay (Dành cho người dùng)
 
-- **Tải trực ti��p file `.exe` (v1.0.0):**  
+- **Tải trực tiếp file `.exe` (v1.0.0):**  
   👉 [**OpenAI_Codex_Auto_Verifier.exe**](https://github.com/khangho2611/openai-codex-auto-verifier/releases/download/v1.0.0/OpenAI_Codex_Auto_Verifier.exe)
 - **Hoặc xem tất cả phiên bản tại trang Releases:**  
   👉 [**GitHub Releases (Bản mới nhất)**](https://github.com/khangho2611/openai-codex-auto-verifier/releases/latest)
